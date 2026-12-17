@@ -19,3 +19,19 @@ _Avoid_: Idiomas do app, idioma da interface
 **Idioma principal**:
 O primeiro dos Idiomas do usuário: aquele que vale quando o idioma de um Ditado não puder ser determinado entre os declarados.
 _Avoid_: Idioma padrão
+
+**Dicionário**:
+Os Termos que o usuário quer que o Ditado escreva com uma grafia específica. Um só por usuário, sem idioma por Termo.
+_Avoid_: Vocabulário, glossário do usuário
+
+**Termo**:
+Uma palavra ou expressão do Dicionário: a grafia correta e, opcionalmente, suas Formas ouvidas.
+_Avoid_: Palavra personalizada, entrada
+
+**Forma ouvida**:
+Uma grafia errada que o Ditado costuma produzir para um Termo e que é sempre trocada pela grafia correta. Só o usuário a define.
+_Avoid_: Variante, apelido, regra de substituição
+
+**Termo aprendido**:
+Um Termo que entrou no Dicionário porque o usuário corrigiu, no próprio campo, uma palavra que acabara de ditar.
+_Avoid_: Sugestão, termo automático
