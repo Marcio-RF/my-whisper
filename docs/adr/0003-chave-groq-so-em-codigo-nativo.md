@@ -1,0 +1,3 @@
+# Chave Groq só no cofre do sistema e no código nativo
+
+A chave Groq de cada usuário fica no cofre do sistema (Gerenciador de Credenciais do Windows, pela crate `keyring`; no Android, cifrada com chave do Android Keystore) e só o adaptador HTTP nativo (Rust ou Kotlin) a lê, para acrescentar o cabeçalho `Authorization`. Ela nunca entra no núcleo TS, na webview, nos documentos JSON, no export do Dicionário nem em logs. Depois de gravada, a interface mostra apenas os últimos 4 caracteres. Assim, uma falha no código JS não consegue expor a chave. Guardar a chave fora do aparelho (num repositório ou num serviço) foi descartado: exigiria um servidor ou exporia a chave.
