@@ -35,3 +35,11 @@ _Avoid_: Variante, apelido, regra de substituição
 **Termo aprendido**:
 Um Termo que entrou no Dicionário porque o usuário corrigiu, no próprio campo, uma palavra que acabara de ditar.
 _Avoid_: Sugestão, termo automático
+
+**Widget**:
+O controle flutuante do Ditado, em qualquer estado: em repouso, gravando, processando, concluído ou com erro.
+_Avoid_: Pílula, overlay, bolha
+
+**FAB**:
+A forma em repouso do Widget: o botão que o usuário toca para começar um Ditado.
+_Avoid_: Botão flutuante (como nome), ícone
